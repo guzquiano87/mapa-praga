@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_eb029c00d8fabe46192979d8878d3cf8 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_eb029c00d8fabe46192979d8878d3cf8" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_eb029c00d8fabe46192979d8878d3cf8 = L.map(
+                "map_eb029c00d8fabe46192979d8878d3cf8",
+                {
+                    center: [50.083, 14.42],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 14,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_4e47c88dd4cb05c80ea10e5e3c70f990 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_eb029c00d8fabe46192979d8878d3cf8);
+        
+    
+            var marker_2d83584ab6928608c6390ae1d00f6c17 = L.marker(
+                [50.07542, 14.43058],
+                {}
+            ).addTo(map_eb029c00d8fabe46192979d8878d3cf8);
+        
+    
+            var icon_d3c7460e16092562bb71136c128a65cf = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_2d83584ab6928608c6390ae1d00f6c17.setIcon(icon_d3c7460e16092562bb71136c128a65cf);
+        
+    
+        var popup_510ed2f4398bce4be9ff5a338c512344 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_7433a8ba11b8ea3d5fa4288f6fe397b3 = $(`<div id="html_7433a8ba11b8ea3d5fa4288f6fe397b3" style="width: 100.0%; height: 100.0%;">14/08 – 1. Hotel Beránek</div>`)[0];
+            popup_510ed2f4398bce4be9ff5a338c512344.setContent(html_7433a8ba11b8ea3d5fa4288f6fe397b3);
+        
+
+        marker_2d83584ab6928608c6390ae1d00f6c17.bindPopup(popup_510ed2f4398bce4be9ff5a338c512344)
+        ;
+
+        
+    
+    
+            marker_2d83584ab6928608c6390ae1d00f6c17.bindTooltip(
+                `<div>
+                     14/08 – 1. Hotel Beránek
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_c06a620fdf47ed8aa8a45a42266a140d = L.marker(
+                [50.08483, 14.42391],
+                {}
+            ).addTo(map_eb029c00d8fabe46192979d8878d3cf8);
+        
+    
+            var icon_8a6dc2526d7ce9763bbd2f79049f44fe = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_c06a620fdf47ed8aa8a45a42266a140d.setIcon(icon_8a6dc2526d7ce9763bbd2f79049f44fe);
+        
+    
+        var popup_a3e25db539cbae7794cd05ee93ef89b5 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_bbe35bf565c257ac81050f24e0316d46 = $(`<div id="html_bbe35bf565c257ac81050f24e0316d46" style="width: 100.0%; height: 100.0%;">14/08 – 2. Havelský Market</div>`)[0];
+            popup_a3e25db539cbae7794cd05ee93ef89b5.setContent(html_bbe35bf565c257ac81050f24e0316d46);
+        
+
+        marker_c06a620fdf47ed8aa8a45a42266a140d.bindPopup(popup_a3e25db539cbae7794cd05ee93ef89b5)
+        ;
+
+        
+    
+    
+            marker_c06a620fdf47ed8aa8a45a42266a140d.bindTooltip(
+                `<div>
+                     14/08 – 2. Havelský Market
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_521435c0cd80f072fae735d22ed1f45b = L.marker(
+                [50.09037, 14.43113],
+                {}
+            ).addTo(map_eb029c00d8fabe46192979d8878d3cf8);
+        
+    
+            var icon_28df320bc011b86545d8f8c030d91a24 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_521435c0cd80f072fae735d22ed1f45b.setIcon(icon_28df320bc011b86545d8f8c030d91a24);
+        
+    
+        var popup_0dbcd2f30e92da5d1c4123a041052438 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_2c74712417962c858b47053af8e0c231 = $(`<div id="html_2c74712417962c858b47053af8e0c231" style="width: 100.0%; height: 100.0%;">14/08 – 3. Palacio YMCA (Paternoster)</div>`)[0];
+            popup_0dbcd2f30e92da5d1c4123a041052438.setContent(html_2c74712417962c858b47053af8e0c231);
+        
+
+        marker_521435c0cd80f072fae735d22ed1f45b.bindPopup(popup_0dbcd2f30e92da5d1c4123a041052438)
+        ;
+
+        
+    
+    
+            marker_521435c0cd80f072fae735d22ed1f45b.bindTooltip(
+                `<div>
+                     14/08 – 3. Palacio YMCA (Paternoster)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var poly_line_62f4f1287c6df5233a59b4f76dc7b9c7 = L.polyline(
+                [[50.07542, 14.43058], [50.08483, 14.42391], [50.09037, 14.43113]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_eb029c00d8fabe46192979d8878d3cf8);
+        
+    
+            var marker_bcf4e94d6d5ff8eeda733dab97bb1dcc = L.marker(
+                [50.08062, 14.42502],
+                {}
+            ).addTo(map_eb029c00d8fabe46192979d8878d3cf8);
+        
+    
+            var icon_14e92235c9124c505acbc4553e2c5fb1 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_bcf4e94d6d5ff8eeda733dab97bb1dcc.setIcon(icon_14e92235c9124c505acbc4553e2c5fb1);
+        
+    
+        var popup_6f56486436c53315811b801a2b04638e = L.popup({"maxWidth": "100%"});
+
+        
+            var html_e7d324338d18107cbfea4d5ad4220ca2 = $(`<div id="html_e7d324338d18107cbfea4d5ad4220ca2" style="width: 100.0%; height: 100.0%;">15/08 – 1. Jardín Františkánská</div>`)[0];
+            popup_6f56486436c53315811b801a2b04638e.setContent(html_e7d324338d18107cbfea4d5ad4220ca2);
+        
+
+        marker_bcf4e94d6d5ff8eeda733dab97bb1dcc.bindPopup(popup_6f56486436c53315811b801a2b04638e)
+        ;
+
+        
+    
+    
+            marker_bcf4e94d6d5ff8eeda733dab97bb1dcc.bindTooltip(
+                `<div>
+                     15/08 – 1. Jardín Františkánská
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_7fb1fb59c460ccce0db0d139ffa3e19a = L.marker(
+                [50.08725, 14.41949],
+                {}
+            ).addTo(map_eb029c00d8fabe46192979d8878d3cf8);
+        
+    
+            var icon_cf1b73b8fc645a2036b053efc4961c78 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_7fb1fb59c460ccce0db0d139ffa3e19a.setIcon(icon_cf1b73b8fc645a2036b053efc4961c78);
+        
+    
+        var popup_015a5a9464968be7bf611d8add778943 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_813fab08e2aae4b984be3736786429d2 = $(`<div id="html_813fab08e2aae4b984be3736786429d2" style="width: 100.0%; height: 100.0%;">15/08 – 2. Biblioteca Municipal (Idiom)</div>`)[0];
+            popup_015a5a9464968be7bf611d8add778943.setContent(html_813fab08e2aae4b984be3736786429d2);
+        
+
+        marker_7fb1fb59c460ccce0db0d139ffa3e19a.bindPopup(popup_015a5a9464968be7bf611d8add778943)
+        ;
+
+        
+    
+    
+            marker_7fb1fb59c460ccce0db0d139ffa3e19a.bindTooltip(
+                `<div>
+                     15/08 – 2. Biblioteca Municipal (Idiom)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2f2bcabbf6862d8cdc1d782c593431ba = L.marker(
+                [50.08151, 14.42062],
+                {}
+            ).addTo(map_eb029c00d8fabe46192979d8878d3cf8);
+        
+    
+            var icon_6d7516e96a0c874a8bd179ac012b2afd = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_2f2bcabbf6862d8cdc1d782c593431ba.setIcon(icon_6d7516e96a0c874a8bd179ac012b2afd);
+        
+    
+        var popup_de016c84d78ad44516fb2b3db34016ed = L.popup({"maxWidth": "100%"});
+
+        
+            var html_d217ff84958a72ff4017ccd3108309b7 = $(`<div id="html_d217ff84958a72ff4017ccd3108309b7" style="width: 100.0%; height: 100.0%;">15/08 – 3. Cabeza de Kafka</div>`)[0];
+            popup_de016c84d78ad44516fb2b3db34016ed.setContent(html_d217ff84958a72ff4017ccd3108309b7);
+        
+
+        marker_2f2bcabbf6862d8cdc1d782c593431ba.bindPopup(popup_de016c84d78ad44516fb2b3db34016ed)
+        ;
+
+        
+    
+    
+            marker_2f2bcabbf6862d8cdc1d782c593431ba.bindTooltip(
+                `<div>
+                     15/08 – 3. Cabeza de Kafka
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_451b2ff2b4037c9a08fe24a5e4142c79 = L.marker(
+                [50.08192, 14.42689],
+                {}
+            ).addTo(map_eb029c00d8fabe46192979d8878d3cf8);
+        
+    
+            var icon_8221a195fa5f7980e83f4183607efbed = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_451b2ff2b4037c9a08fe24a5e4142c79.setIcon(icon_8221a195fa5f7980e83f4183607efbed);
+        
+    
+        var popup_e55ebcbe8a348ff76978cce4c51d66ed = L.popup({"maxWidth": "100%"});
+
+        
+            var html_06fce52ce8f47ed9ff68bb2f2e4b5b1f = $(`<div id="html_06fce52ce8f47ed9ff68bb2f2e4b5b1f" style="width: 100.0%; height: 100.0%;">15/08 – 4. Výtopna (Cena)</div>`)[0];
+            popup_e55ebcbe8a348ff76978cce4c51d66ed.setContent(html_06fce52ce8f47ed9ff68bb2f2e4b5b1f);
+        
+
+        marker_451b2ff2b4037c9a08fe24a5e4142c79.bindPopup(popup_e55ebcbe8a348ff76978cce4c51d66ed)
+        ;
+
+        
+    
+    
+            marker_451b2ff2b4037c9a08fe24a5e4142c79.bindTooltip(
+                `<div>
+                     15/08 – 4. Výtopna (Cena)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var poly_line_1a030c63188c69c62bf0e6b07e350799 = L.polyline(
+                [[50.08062, 14.42502], [50.08725, 14.41949], [50.08151, 14.42062], [50.08192, 14.42689]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_eb029c00d8fabe46192979d8878d3cf8);
+        
+    
+            var marker_7826d0843d87e2f33340968b6242b01c = L.marker(
+                [50.08607, 14.40846],
+                {}
+            ).addTo(map_eb029c00d8fabe46192979d8878d3cf8);
+        
+    
+            var icon_cbc95a233ef380b39d97a0cb9f2e92d7 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_7826d0843d87e2f33340968b6242b01c.setIcon(icon_cbc95a233ef380b39d97a0cb9f2e92d7);
+        
+    
+        var popup_513bc487db637f554506e1e12343689a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b0c868835cf417dc9fd5c0b04b0341c0 = $(`<div id="html_b0c868835cf417dc9fd5c0b04b0341c0" style="width: 100.0%; height: 100.0%;">16/08 – 1. Vinárna Čertovka (calle estrecha)</div>`)[0];
+            popup_513bc487db637f554506e1e12343689a.setContent(html_b0c868835cf417dc9fd5c0b04b0341c0);
+        
+
+        marker_7826d0843d87e2f33340968b6242b01c.bindPopup(popup_513bc487db637f554506e1e12343689a)
+        ;
+
+        
+    
+    
+            marker_7826d0843d87e2f33340968b6242b01c.bindTooltip(
+                `<div>
+                     16/08 – 1. Vinárna Čertovka (calle estrecha)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_68e6fbc6b6b325611237f149131f0e14 = L.marker(
+                [50.08635, 14.40807],
+                {}
+            ).addTo(map_eb029c00d8fabe46192979d8878d3cf8);
+        
+    
+            var icon_7ba3357db062cf3320f15752c1063fec = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_68e6fbc6b6b325611237f149131f0e14.setIcon(icon_7ba3357db062cf3320f15752c1063fec);
+        
+    
+        var popup_edbeeff01a75d4cce6429ee416b9be52 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_96cc25aad4cbfff8dfc4bb620f48e74d = $(`<div id="html_96cc25aad4cbfff8dfc4bb620f48e74d" style="width: 100.0%; height: 100.0%;">16/08 – 2. Pork’s (helado de cerveza)</div>`)[0];
+            popup_edbeeff01a75d4cce6429ee416b9be52.setContent(html_96cc25aad4cbfff8dfc4bb620f48e74d);
+        
+
+        marker_68e6fbc6b6b325611237f149131f0e14.bindPopup(popup_edbeeff01a75d4cce6429ee416b9be52)
+        ;
+
+        
+    
+    
+            marker_68e6fbc6b6b325611237f149131f0e14.bindTooltip(
+                `<div>
+                     16/08 – 2. Pork’s (helado de cerveza)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_46f4a19c154436dc9f4f0f917b86403e = L.marker(
+                [50.07548, 14.41432],
+                {}
+            ).addTo(map_eb029c00d8fabe46192979d8878d3cf8);
+        
+    
+            var icon_dadad00e8eeb7003b4abbc117bbc36ab = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_46f4a19c154436dc9f4f0f917b86403e.setIcon(icon_dadad00e8eeb7003b4abbc117bbc36ab);
+        
+    
+        var popup_bafaf8cb6b565ee4402048c5bbdc5f95 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_2e913345bcb422133cbf109f1bf9e27e = $(`<div id="html_2e913345bcb422133cbf109f1bf9e27e" style="width: 100.0%; height: 100.0%;">16/08 – 3. Casa Danzante</div>`)[0];
+            popup_bafaf8cb6b565ee4402048c5bbdc5f95.setContent(html_2e913345bcb422133cbf109f1bf9e27e);
+        
+
+        marker_46f4a19c154436dc9f4f0f917b86403e.bindPopup(popup_bafaf8cb6b565ee4402048c5bbdc5f95)
+        ;
+
+        
+    
+    
+            marker_46f4a19c154436dc9f4f0f917b86403e.bindTooltip(
+                `<div>
+                     16/08 – 3. Casa Danzante
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_ca990bb7a25729452da094739a224732 = L.marker(
+                [50.07518, 14.41761],
+                {}
+            ).addTo(map_eb029c00d8fabe46192979d8878d3cf8);
+        
+    
+            var icon_4266346fcbbd5499da69bbad7f6ca5e3 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_ca990bb7a25729452da094739a224732.setIcon(icon_4266346fcbbd5499da69bbad7f6ca5e3);
+        
+    
+        var popup_44e1273f915df1465b9d4a4b5bc7fb86 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_53731204f86a82e99dd9ded2375d945e = $(`<div id="html_53731204f86a82e99dd9ded2375d945e" style="width: 100.0%; height: 100.0%;">16/08 – 4. U Fleků</div>`)[0];
+            popup_44e1273f915df1465b9d4a4b5bc7fb86.setContent(html_53731204f86a82e99dd9ded2375d945e);
+        
+
+        marker_ca990bb7a25729452da094739a224732.bindPopup(popup_44e1273f915df1465b9d4a4b5bc7fb86)
+        ;
+
+        
+    
+    
+            marker_ca990bb7a25729452da094739a224732.bindTooltip(
+                `<div>
+                     16/08 – 4. U Fleků
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_060476b59d00e6ab782fd2c013812950 = L.marker(
+                [50.07282, 14.41447],
+                {}
+            ).addTo(map_eb029c00d8fabe46192979d8878d3cf8);
+        
+    
+            var icon_6045dde37c36fbd816ab7b31cf82e80b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_060476b59d00e6ab782fd2c013812950.setIcon(icon_6045dde37c36fbd816ab7b31cf82e80b);
+        
+    
+        var popup_74359e08ef1ac44afd2c5975ce397b0c = L.popup({"maxWidth": "100%"});
+
+        
+            var html_16dc0dee32dd0b40725052dd901a18bf = $(`<div id="html_16dc0dee32dd0b40725052dd901a18bf" style="width: 100.0%; height: 100.0%;">16/08 – 5. Rašín Embankment (barco)</div>`)[0];
+            popup_74359e08ef1ac44afd2c5975ce397b0c.setContent(html_16dc0dee32dd0b40725052dd901a18bf);
+        
+
+        marker_060476b59d00e6ab782fd2c013812950.bindPopup(popup_74359e08ef1ac44afd2c5975ce397b0c)
+        ;
+
+        
+    
+    
+            marker_060476b59d00e6ab782fd2c013812950.bindTooltip(
+                `<div>
+                     16/08 – 5. Rašín Embankment (barco)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_56a00b3e76675c27057817e307b2e1a8 = L.marker(
+                [50.09537, 14.42144],
+                {}
+            ).addTo(map_eb029c00d8fabe46192979d8878d3cf8);
+        
+    
+            var icon_ea6e7307ea07c2e12b5afb794de8e67c = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_56a00b3e76675c27057817e307b2e1a8.setIcon(icon_ea6e7307ea07c2e12b5afb794de8e67c);
+        
+    
+        var popup_3f2cb44b9174dd03f911068480a72ccd = L.popup({"maxWidth": "100%"});
+
+        
+            var html_9220d66ec37538a011beb9857dced8b2 = $(`<div id="html_9220d66ec37538a011beb9857dced8b2" style="width: 100.0%; height: 100.0%;">16/08 – 6. Letná Beer Garden</div>`)[0];
+            popup_3f2cb44b9174dd03f911068480a72ccd.setContent(html_9220d66ec37538a011beb9857dced8b2);
+        
+
+        marker_56a00b3e76675c27057817e307b2e1a8.bindPopup(popup_3f2cb44b9174dd03f911068480a72ccd)
+        ;
+
+        
+    
+    
+            marker_56a00b3e76675c27057817e307b2e1a8.bindTooltip(
+                `<div>
+                     16/08 – 6. Letná Beer Garden
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var poly_line_bc41952a393b9adbcbc1c16e8f3920e4 = L.polyline(
+                [[50.08607, 14.40846], [50.08635, 14.40807], [50.07548, 14.41432], [50.07518, 14.41761], [50.07282, 14.41447], [50.09537, 14.42144]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_eb029c00d8fabe46192979d8878d3cf8);
+        
+</script>
+</html>
